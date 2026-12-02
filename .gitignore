@@ -1,0 +1,19 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Trained model output
+output/
+model-best/
+model-last/
+
+# Logs and operating system files
+*.log
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
